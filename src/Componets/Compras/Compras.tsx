@@ -84,19 +84,19 @@ export default function Compras () {
                 arr = arr.filter(ins => ins.descripcion.toLowerCase().includes(search.toLowerCase()))
             }
             if(compra.area === "Limpieza"){
-                arr = arr.filter(ins => ins.categoria === "Limpieza")
+                arr = arr.filter(ins => (ins.categoria === "Limpieza" || ins.categoria === "LIMP"))
             }
             if(compra.area === "Seguridad"){
-                arr = arr.filter(ins => ins.categoria === "Seguridad")
+                arr = arr.filter(ins => (ins.categoria === "Seguridad" || ins.categoria === "SEGU"))
             }
             if(compra.area === "Racionamiento"){
-                arr = arr.filter(ins => ins.categoria === "Racionamiento")
+                arr = arr.filter(ins => (ins.categoria === "Racionamiento" || ins.categoria === "RACI"))
             }
             if(compra.area === "Mantenimiento"){
-                arr = arr.filter(ins => ins.categoria === "Mantenimiento")
+                arr = arr.filter(ins => (ins.categoria === "Mantenimiento" || ins.categoria === "MAN"))
             }
             if(compra.tipo === "Indumentaria"){
-                arr = arr.filter(ins => ins.rubro === "Indumentar")
+                arr = arr.filter(ins => (ins.rubro === "Indumentar" || ins.rubro === "IND"))
             }
             setFilteredIns(arr)
         }
